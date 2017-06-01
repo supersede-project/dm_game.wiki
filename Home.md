@@ -1,6 +1,6 @@
 # DMGame
 
-DMGame is part pf the of SUPERSEDE(https://www.supersede.eu/) project
+DMGame is part pf the of the SUPERSEDE (https://www.supersede.eu/) project
 ​
 The DMGame has the purpose of supporting the decision maker in elaborating the feedback received from the system users, transform it into new requirements for the system, and prioritize them.
 
